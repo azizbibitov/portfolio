@@ -4,3 +4,6 @@
 
 # backup written by tools/resume/build.sh
 documents/*.pdf.bak
+
+# untouched Salam screenshots with real chats, kept locally only
+salam-originals/
